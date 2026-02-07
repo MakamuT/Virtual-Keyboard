@@ -50,5 +50,16 @@ body {
   width: 15%;
 }
 .key-extra_wide{
+  max-width: 500px;
   width: 80%;
+}
+ .key-activatable::after{
+  background: red;
+  border-radius: 50%;
+  content: '';
+  height: 8px;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 8px;
 }
