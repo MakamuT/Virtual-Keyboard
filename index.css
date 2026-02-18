@@ -47,11 +47,11 @@ body {
   background: rgba(255, 255, 255, .12);
 }
 .key-wide{
-  width: 15%;
+  width: 12%;
 }
 .key-extra_wide{
   max-width: 500px;
-  width: 80%;
+  width: 36%;
 }
  .key-activatable::after{
   background: rgba(0, 0, 0, .4);
