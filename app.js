@@ -22,10 +22,10 @@ const Keyboard = {
 
         //set up elements
         this.elements.main.classList.add("keyboard", "keyboard-hidden");
-        this.elements.keysContainer.classList.add("keyboard-keys");
+        this.elements.keysContainer.classList.add(".keyboard-keys");
         this.elements.keysContainer.appendChild(this._createkeys());
 
-        this.elements.keys = this.elements.keysContainer.querySelectorAll(".keyboard-key");
+        this.elements.keys = this.elements.keysContainer.querySelectorAll(".key");
 
         //Add to DOM
         this.elements.main.appendChild(this.elements.keysContainer);
@@ -46,14 +46,14 @@ const Keyboard = {
         const keyLayout = [
             "1", "2", "3", "4","5", "6", "7", "8", "9", "0", "backspace", 
             "q","w","e", "r", "t", "y", "u", "i", "o", "p",
-            "cap", "a","s", "d", "f","g", "h", "j","k","l", "enter",
+            "caps", "a","s", "d", "f","g", "h", "j","k","l", "enter",
             "done", "z", "x", "c", "v", "b", "n", "m", ",", ".", "?",
             "space"
         ];
 
         //create html for icon
         const createIconHTML = (icon_name) => {
-            return `<i class="">${icon_name}`
+            return `<i class="material-icons">${icon_name}</i>`;
         };
 
         keyLayout.forEach(key =>{
@@ -62,7 +62,7 @@ const Keyboard = {
 
             //add classes
             keyElement.setAttribute("type", "button");
-            keyElement.classList.add("keyboard-key");
+            keyElement.classList.add("key");
 
             switch (key){
                 case "backspace":
@@ -94,7 +94,7 @@ const Keyboard = {
 
                     case "spacebar":
                         keyElement.classList.add("key-extra_wide");
-                    keyElement.innerHTML = createIconHTML("spacebar");
+                    keyElement.innerHTML = createIconHTML("space_bar");
                     keyElement.addEventListener("click", () =>{
                         this.properties.value += " ";
                         this._triggerEvents("oninput");
